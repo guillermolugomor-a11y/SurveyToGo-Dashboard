@@ -1,0 +1,469 @@
+ENCUESTA DE CLIMA POLÍTICO
+PRESIDENTE(A) MUNICIPAL CUERNAVACA — MORELOS 2026
+Municipio: ____________________
+Sección: __________
+Folio: __________
+Encuestador(a): ____________________
+Supervisor(a)/Equipo: ____________________
+Fecha: ____ /____ /_____
+Hora inicio: ________
+Hora término: ________
+Buenos (as) días / tardes. Mi nombre es ____________________ y soy entrevistador(a) del Instituto Morelense de Estudios Sociodemográficos. (MOSTRAR GAFETE)
+Estamos realizando un estudio sobre diversos temas de interés para el estado de Morelos. La entrevista dura aproximadamente 10 minutos, sus respuestas son completamente confidenciales y la información será utilizada únicamente con fines estadísticos. ¿Me permite hacerle unas preguntas?
+FILTROS
+F1. ¿Me podría decir su edad? _____ años
+(ENCUESTADOR. Si es menor de 18 años, terminar y agradecer)
+18 a 19 años
+20 a 35 años
+36 a 50 años
+51 a 60 años
+Más de 60
+F2. ¿Cuenta con Credencial de Elector vigente del estado de Morelos?
+Sí
+No (ENCUESTADOR: terminar encuesta)
+F3. ¿Me puede indicar en qué municipio vive? (ENCUESTADOR: respuesta espontánea; terminar encuesta si no vive en municipio que se está encuestando)
+Cuernavaca
+Otro municipio (ENCUESTADOR: terminar encuesta)
+F4. Sexo (ENCUESTADOR: anotar sin preguntar)
+Masculino
+Femenino
+I. CONSUMO DE MEDIOS
+1. ¿Usted en qué medio confía más para informarse sobre lo que pasa en el País y en el Estado de Morelos? (ENCUESTADOR: leer todas las opciones y esperar respuesta)
+Código
+Opción
+1
+Televisión
+2
+Mañanera de la Presidenta
+3
+Radio
+4
+Amigos o familiares
+5
+Periódicos
+6
+Revistas
+7
+WhatsApp
+8
+Sitios web de noticias
+9
+Redes sociales
+97
+Otro (Espontaneo; no leer)
+98
+Ninguno (Espontaneo; no leer)
+99
+No sabe/No respondió (Espontaneo; no leer)
+2. A usted, ¿qué tanto le interesa la política: mucho, algo, poco o nada?
+Mucho99 No sabe/No respondió (Respuesta espontánea; no leer)
+Algo
+Poco
+Nada
+II. SITUACIÓN ACTUAL
+3. En términos generales, ¿usted diría que las cosas en el estado de Morelos van en la dirección correcta o van en la dirección incorrecta?
+Van en la dirección correcta99 NS/NR (Respuesta espontánea; no leer)
+Ni en la correcta, ni en la incorrecta (Respuesta espontánea; no leer)
+Van en la dirección incorrecta
+4. ¿Cuál diría usted que es el problema más importante que enfrenta el Municipio de Cuernavaca hoy en día? (ENCUESTADOR: Respuesta espontánea; anotar textual y posteriormente seleccionar la categoría que mejor corresponda.)
+R: _______________________________________________________
+Código
+Problema
+1
+Inseguridad y delincuencia
+2
+Extorsiones, cobro de piso o crimen organizado
+3
+Corrupción
+4
+Abusos o corrupción policial
+5
+Falta de empleo
+6
+Bajos ingresos o problemas económicos
+7
+Pobreza y carencias sociales
+8
+Falta de agua potable
+9
+Problemas de drenaje, alcantarillado o inundaciones
+10
+Acumulación de basura o falta de limpieza
+11
+Falta de alumbrado público
+12
+Calles en mal estado, baches o falta de pavimentación
+13
+Problemas de tránsito, movilidad o vialidades
+14
+Deficiencias en el transporte público
+15
+Problemas de salud o falta de atención médica
+16
+Problemas educativos o falta de oportunidades educativas
+17
+Contaminación o deterioro ambiental
+18
+Violencia familiar o contra las mujeres
+19
+Problemas del campo o de la actividad agrícola
+20
+Mal gobierno o mala administración municipal
+97
+Otro (Respuesta espontánea; no leer)
+99
+No sabe / No respondió (Respuesta espontánea; no leer)
+III. INTENCIÓN DE VOTO POR PARTIDO — PRESIDENTE MUNICIPAL
+5. Si el día de hoy se llevaran a cabo elecciones para elegir a la próxima Presidenta o próximo Presidente Municipal de Cuernavaca, ¿por cuál partido votaría usted? (APP: aleatorizar orden de partidos; ENCUESTADOR: leer opciones, apoyarse con tarjeta de partidos y esperar respuesta)
+Código
+Partido
+1
+PAN
+2
+PRI
+3
+PT
+4
+Partido Verde
+5
+Movimiento Ciudadano
+6
+Morena
+7
+Nueva Alianza Morelos
+8
+Morelos Progresa
+9
+RSP Morelos
+10
+PRD Morelos
+97
+Otro (Espontaneo; no leer)
+98
+Ninguno (Espontaneo; no leer)
+99
+NS/NR (Espontaneo; no leer)
+6. Ahora dígame, ¿por cuál partido usted NUNCA votaría para Presidente(a) Municipal de Cuernavaca? (ENCUESTADOR: Respuesta espontánea; no leer. Mostrar tarjeta con logo de partidos)
+Código
+Partido
+1
+PAN
+2
+PRI
+3
+PT
+4
+Partido Verde
+5
+Movimiento Ciudadano
+6
+Morena
+7
+Nueva Alianza Morelos
+8
+Morelos Progresa
+9
+RSP Morelos
+10
+PRD Morelos
+97
+Otro
+98
+Ninguno
+99
+NS/NR
+IV. CANDIDATURAS MORENA
+Ahora, le voy a preguntar sobre algunos personajes de la vida pública de Morelos.
+7. Antes de que se lo mencionara, ¿usted había oído hablar o no de…? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)
+Sí
+No
+99) NS/NR (Espontaneo; no leer)
+A.
+Javier Bolaños
+1
+2
+99
+B.
+Víctor Wero Mercado
+1
+2
+99
+C.
+Luis Machuca
+1
+2
+99
+D.
+Sandra Anaya
+1
+2
+99
+E.
+Ale Flores
+1
+2
+99
+F.
+Meggie Salgado
+1
+2
+99
+G.
+Johann Moreno
+1
+2
+99
+H.
+Jesús Rosales
+1
+2
+99
+I.
+Agustín Alonso
+1
+2
+99
+J.
+Juan Ángel Flores
+1
+2
+99
+K.
+Elia Ortiz
+1
+2
+99
+L.
+Paula Trade
+1
+2
+99
+(APP: Siguiente bloque de preguntas, de 8 a 11, se aplica por cada aspirante solo sí es conocido en pregunta 7; aleatorizar los nombres)
+8. ¿Cuál es su opinión sobre …?: buena o mala
+(ENCUESTADOR: Leer nombres)
+8a. ¿Qué tan honesto(a) considera a…?: mucho, algo, poco o nada
+(ENCUESTADOR: Leer nombres)
+8b. ¿Qué tan cercano(a) a la gente considera a…?: mucho, algo, poco o nada
+(ENCUESTADOR: Leer nombres)
+8c. ¿Qué tanto considera que conoce su municipio?: mucho, algo, poco o nada
+8d. ¿Qué tanto considera que cumple lo que dice?: mucho, algo, poco o nada
+1 Buena / 2 Regular (No leer) / 3 Mala / 99 NS (No leer)
+1 Mucho / 2 Algo / 3 Poco / 4 Nada / 99 NS/NC (No leer)
+1 Mucho / 2 Algo / 3 Poco / 4 Nada / 99 NS/NC (No leer)
+1 Mucho / 2 Algo / 3 Poco / 4 Nada / 99 NS/NC (No leer)
+1 Mucho / 2 Algo / 3 Poco / 4 Nada / 99 NS/NC (No leer)
+A.
+Javier Bolaños
+B.
+Víctor Wero Mercado
+C.
+Luis Machuca
+D.
+Sandra Anaya
+E.
+Ale Flores
+F.
+Meggie Salgado
+G.
+Johann Moreno
+H.
+Jesús Rosales
+I.
+Agustín Alonso
+J.
+Juan Ángel Flores
+K.
+Elia Ortiz
+L.
+Paula Trade
+9. ¿Lo(a) considera buen(a) candidato(a) para Presidente(a) Municipal de Cuernavaca?
+10. ¿Usted votaría o nunca votaría para Presidente(a) Municipal por…?
+(ENCUESTADOR: Leer nombres)
+11. ¿Con cuál partido político relaciona a…?
+(ENCUESTADOR: Leer nombres)
+1 Sí / 2 No / 99 NS/NC (No leer)
+1 Votaría / 2 Nunca votaría / 99 NS/NC (No leer)
+1 PAN / 2 PRI / 3 PRD / 4 PT / 5 PVEM / 6 MC / 7 Morena / 97 Otro / 98 Ninguno / 99 NS/NC (No leer)
+A.
+Javier Bolaños
+B.
+Víctor Wero Mercado
+C.
+Luis Machuca
+D.
+Sandra Anaya
+E.
+Ale Flores
+F.
+Meggie Salgado
+G.
+Johann Moreno
+H.
+Jesús Rosales
+I.
+Agustín Alonso
+J.
+Juan Ángel Flores
+K.
+Elia Ortiz
+L.
+Paula Trade
+V. CANDIDATURAS OPOSICIÓN
+12. Antes de que se lo mencionara, ¿usted había oído hablar o no de…? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)
+Sí
+(Pase a pregunta 13)
+No
+(Pase a pregunta 14)
+99) NS/NR (Espontaneo; no leer) (Pase a pregunta 14)
+A.
+Jorge Argüelles
+1
+2
+99
+B.
+Lucy Meza
+1
+2
+99
+C.
+Jorge Meade
+1
+2
+99
+D.
+Manuel Martínez Garrigos
+1
+2
+99
+E.
+Daniel Terrazas
+1
+2
+99
+F.
+Andy Gordillo
+1
+2
+99
+G.
+Jessica Ortega
+1
+2
+99
+(APP: Siguiente pregunta se aplica sólo si conoce al personaje en pregunta 12)
+13. ¿Cuál es su opinión sobre …., buena o mala? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)
+Buena
+Regular
+Mala
+99) NS/NR (Espontaneo; no leer)
+A.
+Jorge Argüelles
+1
+2
+3
+99
+B.
+Lucy Meza
+1
+2
+3
+99
+C.
+Jorge Meade
+1
+2
+3
+99
+D.
+Manuel Martínez Garrigos
+1
+2
+3
+99
+E.
+Daniel Terrazas
+1
+2
+3
+99
+F.
+Andy Gordillo
+1
+2
+3
+99
+G.
+Jessica Ortega
+1
+2
+3
+99
+V. PREFERENCIA INTERNA MORENA
+14. Próximamente MORENA va a elegir la candidatura para Presidente(a) Municipal de Cuernavaca. De la siguiente lista, ¿usted a quién prefiere como candidato(a)? (ENCUESTADOR: Mostrar tarjeta con nombres)
+Javier Bolaños
+Víctor Wero Mercado
+Luis Machuca
+Sandra Anaya
+Ale Flores
+Meggie Salgado
+Johann Moreno
+Jesús Rosales
+Agustín Alonso
+Juan Ángel Flores
+Elia Ortiz
+Paula Trade
+97) Otro (Respuesta espontánea; no leer)
+98) Ninguno(a) (Respuesta espontánea; no leer)
+99) NS/NR (Respuesta espontánea; no leer)
+VI. SOCIODEMOGRÁFICOS
+15. Considerando a todos los miembros que trabajan en su hogar. Aproximadamente, ¿cuál es su ingreso mensual familiar? (ENCUESTADOR: leer opciones y esperar respuesta)
+Código
+Ingreso
+1
+Hasta $4,300
+2
+$4,300 a $13,000
+3
+$13,001 a $21,500
+4
+$21,501 a $30,000
+5
+$30,001 a $47,500
+6
+$47,501 a $90,500
+7
+Más de $90,500
+99
+NS/NR (Respuesta espontánea; no leer)
+¿Y usted tiene cuenta de ….? (ENCUESTADOR: leer opciones y esperar una o más respuestas)
+Plataforma
+Sí
+No
+99. NS/NR
+(Espontaneo; no leer)
+Correo electrónico
+1
+2
+99
+Facebook
+1
+2
+99
+WhatsApp
+1
+2
+99
+X/Twitter
+1
+2
+99
+Instagram
+1
+2
+99
+TikTok
+1
+2
+99
+Es todo, muchas gracias.
+3

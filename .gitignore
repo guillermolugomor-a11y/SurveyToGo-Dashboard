@@ -1,0 +1,20 @@
+# Credenciales y variables de entorno (¡Crítico para seguridad!)
+.env
+
+# Archivos de depuración y temporales de datos
+sample_interview.xml
+sample_completed_interview.xml
+get_sample.py
+find_completed.py
+RESTAPITestBed-Sources/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales de sistema y Office
+.DS_Store
+Thumbs.db
+~$*
+*.tmp

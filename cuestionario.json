@@ -1,0 +1,1026 @@
+{
+    "survey_structure": [
+        {
+            "code": "F1",
+            "text": "¿Me podría decir su edad? _____ años",
+            "options": [
+                {
+                    "code": "18",
+                    "text": "a 19 años"
+                },
+                {
+                    "code": "20",
+                    "text": "a 35 años"
+                },
+                {
+                    "code": "36",
+                    "text": "a 50 años"
+                },
+                {
+                    "code": "51",
+                    "text": "a 60 años"
+                },
+                {
+                    "code": "5",
+                    "text": "Más de 60"
+                }
+            ]
+        },
+        {
+            "code": "F2",
+            "text": "¿Cuenta con Credencial de Elector vigente del estado de Morelos?",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Sí"
+                },
+                {
+                    "code": "2",
+                    "text": "No (ENCUESTADOR: terminar encuesta)"
+                }
+            ]
+        },
+        {
+            "code": "F3",
+            "text": "¿Me puede indicar en qué municipio vive? (ENCUESTADOR: respuesta espontánea; terminar encuesta si no vive en municipio que se está encuestando)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Cuernavaca"
+                },
+                {
+                    "code": "2",
+                    "text": "Otro municipio (ENCUESTADOR: terminar encuesta)"
+                }
+            ]
+        },
+        {
+            "code": "F4",
+            "text": "Sexo (ENCUESTADOR: anotar sin preguntar)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Masculino"
+                },
+                {
+                    "code": "2",
+                    "text": "Femenino"
+                }
+            ]
+        },
+        {
+            "code": "1",
+            "text": "¿Usted en qué medio confía más para informarse sobre lo que pasa en el País y en el Estado de Morelos? (ENCUESTADOR: leer todas las opciones y esperar respuesta)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Televisión"
+                },
+                {
+                    "code": "2",
+                    "text": "Mañanera de la Presidenta"
+                },
+                {
+                    "code": "3",
+                    "text": "Radio"
+                },
+                {
+                    "code": "4",
+                    "text": "Amigos o familiares"
+                },
+                {
+                    "code": "5",
+                    "text": "Periódicos"
+                },
+                {
+                    "code": "6",
+                    "text": "Revistas"
+                },
+                {
+                    "code": "7",
+                    "text": "WhatsApp"
+                },
+                {
+                    "code": "8",
+                    "text": "Sitios web de noticias"
+                },
+                {
+                    "code": "9",
+                    "text": "Redes sociales"
+                },
+                {
+                    "code": "97",
+                    "text": "Otro (Espontaneo; no leer)"
+                },
+                {
+                    "code": "98",
+                    "text": "Ninguno (Espontaneo; no leer)"
+                },
+                {
+                    "code": "99",
+                    "text": "No sabe/No respondió (Espontaneo; no leer)"
+                }
+            ]
+        },
+        {
+            "code": "2",
+            "text": "A usted, ¿qué tanto le interesa la política: mucho, algo, poco o nada?",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Mucho99 No sabe/No respondió (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "2",
+                    "text": "Algo"
+                },
+                {
+                    "code": "3",
+                    "text": "Poco"
+                },
+                {
+                    "code": "4",
+                    "text": "Nada"
+                }
+            ]
+        },
+        {
+            "code": "3",
+            "text": "En términos generales, ¿usted diría que las cosas en el estado de Morelos van en la dirección correcta o van en la dirección incorrecta?",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Van en la dirección correcta99 NS/NR (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "2",
+                    "text": "Ni en la correcta, ni en la incorrecta (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "3",
+                    "text": "Van en la dirección incorrecta"
+                }
+            ]
+        },
+        {
+            "code": "4",
+            "text": "¿Cuál diría usted que es el problema más importante que enfrenta el Municipio de Cuernavaca hoy en día? (ENCUESTADOR: Respuesta espontánea; anotar textual y posteriormente seleccionar la categoría que mejor corresponda.)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "R: _______________________________________________________"
+                },
+                {
+                    "code": "1",
+                    "text": "Inseguridad y delincuencia"
+                },
+                {
+                    "code": "2",
+                    "text": "Extorsiones, cobro de piso o crimen organizado"
+                },
+                {
+                    "code": "3",
+                    "text": "Corrupción"
+                },
+                {
+                    "code": "4",
+                    "text": "Abusos o corrupción policial"
+                },
+                {
+                    "code": "5",
+                    "text": "Falta de empleo"
+                },
+                {
+                    "code": "6",
+                    "text": "Bajos ingresos o problemas económicos"
+                },
+                {
+                    "code": "7",
+                    "text": "Pobreza y carencias sociales"
+                },
+                {
+                    "code": "8",
+                    "text": "Falta de agua potable"
+                },
+                {
+                    "code": "9",
+                    "text": "Problemas de drenaje, alcantarillado o inundaciones"
+                },
+                {
+                    "code": "10",
+                    "text": "Acumulación de basura o falta de limpieza"
+                },
+                {
+                    "code": "11",
+                    "text": "Falta de alumbrado público"
+                },
+                {
+                    "code": "12",
+                    "text": "Calles en mal estado, baches o falta de pavimentación"
+                },
+                {
+                    "code": "13",
+                    "text": "Problemas de tránsito, movilidad o vialidades"
+                },
+                {
+                    "code": "14",
+                    "text": "Deficiencias en el transporte público"
+                },
+                {
+                    "code": "15",
+                    "text": "Problemas de salud o falta de atención médica"
+                },
+                {
+                    "code": "16",
+                    "text": "Problemas educativos o falta de oportunidades educativas"
+                },
+                {
+                    "code": "17",
+                    "text": "Contaminación o deterioro ambiental"
+                },
+                {
+                    "code": "18",
+                    "text": "Violencia familiar o contra las mujeres"
+                },
+                {
+                    "code": "19",
+                    "text": "Problemas del campo o de la actividad agrícola"
+                },
+                {
+                    "code": "20",
+                    "text": "Mal gobierno o mala administración municipal"
+                },
+                {
+                    "code": "97",
+                    "text": "Otro (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "99",
+                    "text": "No sabe / No respondió (Respuesta espontánea; no leer)"
+                }
+            ]
+        },
+        {
+            "code": "5",
+            "text": "Si el día de hoy se llevaran a cabo elecciones para elegir a la próxima Presidenta o próximo Presidente Municipal de Cuernavaca, ¿por cuál partido votaría usted? (APP: aleatorizar orden de partidos; ENCUESTADOR: leer opciones, apoyarse con tarjeta de partidos y esperar respuesta)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "PAN"
+                },
+                {
+                    "code": "2",
+                    "text": "PRI"
+                },
+                {
+                    "code": "3",
+                    "text": "PT"
+                },
+                {
+                    "code": "4",
+                    "text": "Partido Verde"
+                },
+                {
+                    "code": "5",
+                    "text": "Movimiento Ciudadano"
+                },
+                {
+                    "code": "6",
+                    "text": "Morena"
+                },
+                {
+                    "code": "7",
+                    "text": "Nueva Alianza Morelos"
+                },
+                {
+                    "code": "8",
+                    "text": "Morelos Progresa"
+                },
+                {
+                    "code": "9",
+                    "text": "RSP Morelos"
+                },
+                {
+                    "code": "10",
+                    "text": "PRD Morelos"
+                },
+                {
+                    "code": "97",
+                    "text": "Otro (Espontaneo; no leer)"
+                },
+                {
+                    "code": "98",
+                    "text": "Ninguno (Espontaneo; no leer)"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Espontaneo; no leer)"
+                }
+            ]
+        },
+        {
+            "code": "6",
+            "text": "Ahora dígame, ¿por cuál partido usted NUNCA votaría para Presidente(a) Municipal de Cuernavaca? (ENCUESTADOR: Respuesta espontánea; no leer. Mostrar tarjeta con logo de partidos)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "PAN"
+                },
+                {
+                    "code": "2",
+                    "text": "PRI"
+                },
+                {
+                    "code": "3",
+                    "text": "PT"
+                },
+                {
+                    "code": "4",
+                    "text": "Partido Verde"
+                },
+                {
+                    "code": "5",
+                    "text": "Movimiento Ciudadano"
+                },
+                {
+                    "code": "6",
+                    "text": "Morena"
+                },
+                {
+                    "code": "7",
+                    "text": "Nueva Alianza Morelos"
+                },
+                {
+                    "code": "8",
+                    "text": "Morelos Progresa"
+                },
+                {
+                    "code": "9",
+                    "text": "RSP Morelos"
+                },
+                {
+                    "code": "10",
+                    "text": "PRD Morelos"
+                },
+                {
+                    "code": "97",
+                    "text": "Otro"
+                },
+                {
+                    "code": "98",
+                    "text": "Ninguno"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR"
+                },
+                {
+                    "code": "14",
+                    "text": "Ahora, le voy a preguntar sobre algunos personajes de la vida pública de Morelos."
+                }
+            ]
+        },
+        {
+            "code": "7",
+            "text": "Antes de que se lo mencionara, ¿usted había oído hablar o no de…? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Sí"
+                },
+                {
+                    "code": "2",
+                    "text": "No"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Espontaneo; no leer)"
+                },
+                {
+                    "code": "4",
+                    "text": "A."
+                },
+                {
+                    "code": "5",
+                    "text": "Javier Bolaños"
+                },
+                {
+                    "code": "9",
+                    "text": "B."
+                },
+                {
+                    "code": "10",
+                    "text": "Víctor Wero Mercado"
+                },
+                {
+                    "code": "14",
+                    "text": "C."
+                },
+                {
+                    "code": "15",
+                    "text": "Luis Machuca"
+                },
+                {
+                    "code": "19",
+                    "text": "D."
+                },
+                {
+                    "code": "20",
+                    "text": "Sandra Anaya"
+                },
+                {
+                    "code": "24",
+                    "text": "E."
+                },
+                {
+                    "code": "25",
+                    "text": "Ale Flores"
+                },
+                {
+                    "code": "29",
+                    "text": "F."
+                },
+                {
+                    "code": "30",
+                    "text": "Meggie Salgado"
+                },
+                {
+                    "code": "34",
+                    "text": "G."
+                },
+                {
+                    "code": "35",
+                    "text": "Johann Moreno"
+                },
+                {
+                    "code": "39",
+                    "text": "H."
+                },
+                {
+                    "code": "40",
+                    "text": "Jesús Rosales"
+                },
+                {
+                    "code": "44",
+                    "text": "Agustín Alonso"
+                },
+                {
+                    "code": "48",
+                    "text": "J."
+                },
+                {
+                    "code": "49",
+                    "text": "Juan Ángel Flores"
+                },
+                {
+                    "code": "53",
+                    "text": "K."
+                },
+                {
+                    "code": "54",
+                    "text": "Elia Ortiz"
+                },
+                {
+                    "code": "58",
+                    "text": "L."
+                },
+                {
+                    "code": "59",
+                    "text": "Paula Trade"
+                }
+            ]
+        },
+        {
+            "code": "8",
+            "text": "¿Cuál es su opinión sobre …?: buena o mala",
+            "options": [
+                {
+                    "code": "8",
+                    "text": "a. ¿Qué tan honesto(a) considera a…?: mucho, algo, poco o nada"
+                },
+                {
+                    "code": "8",
+                    "text": "b. ¿Qué tan cercano(a) a la gente considera a…?: mucho, algo, poco o nada"
+                },
+                {
+                    "code": "8",
+                    "text": "c. ¿Qué tanto considera que conoce su municipio?: mucho, algo, poco o nada"
+                },
+                {
+                    "code": "8",
+                    "text": "d. ¿Qué tanto considera que cumple lo que dice?: mucho, algo, poco o nada"
+                },
+                {
+                    "code": "1",
+                    "text": "Buena / 2 Regular (No leer) / 3 Mala / 99 NS (No leer)"
+                },
+                {
+                    "code": "1",
+                    "text": "Mucho / 2 Algo / 3 Poco / 4 Nada / 99 NS/NC (No leer)"
+                },
+                {
+                    "code": "10",
+                    "text": "A."
+                },
+                {
+                    "code": "11",
+                    "text": "Javier Bolaños"
+                },
+                {
+                    "code": "12",
+                    "text": "B."
+                },
+                {
+                    "code": "13",
+                    "text": "Víctor Wero Mercado"
+                },
+                {
+                    "code": "14",
+                    "text": "C."
+                },
+                {
+                    "code": "15",
+                    "text": "Luis Machuca"
+                },
+                {
+                    "code": "16",
+                    "text": "D."
+                },
+                {
+                    "code": "17",
+                    "text": "Sandra Anaya"
+                },
+                {
+                    "code": "18",
+                    "text": "E."
+                },
+                {
+                    "code": "19",
+                    "text": "Ale Flores"
+                },
+                {
+                    "code": "20",
+                    "text": "F."
+                },
+                {
+                    "code": "21",
+                    "text": "Meggie Salgado"
+                },
+                {
+                    "code": "22",
+                    "text": "G."
+                },
+                {
+                    "code": "23",
+                    "text": "Johann Moreno"
+                },
+                {
+                    "code": "24",
+                    "text": "H."
+                },
+                {
+                    "code": "25",
+                    "text": "Jesús Rosales"
+                },
+                {
+                    "code": "26",
+                    "text": "Agustín Alonso"
+                },
+                {
+                    "code": "27",
+                    "text": "J."
+                },
+                {
+                    "code": "28",
+                    "text": "Juan Ángel Flores"
+                },
+                {
+                    "code": "29",
+                    "text": "K."
+                },
+                {
+                    "code": "30",
+                    "text": "Elia Ortiz"
+                },
+                {
+                    "code": "31",
+                    "text": "L."
+                },
+                {
+                    "code": "32",
+                    "text": "Paula Trade"
+                }
+            ]
+        },
+        {
+            "code": "9",
+            "text": "¿Lo(a) considera buen(a) candidato(a) para Presidente(a) Municipal de Cuernavaca?",
+            "options": []
+        },
+        {
+            "code": "10",
+            "text": "¿Usted votaría o nunca votaría para Presidente(a) Municipal por…?",
+            "options": []
+        },
+        {
+            "code": "11",
+            "text": "¿Con cuál partido político relaciona a…?",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Sí / 2 No / 99 NS/NC (No leer)"
+                },
+                {
+                    "code": "1",
+                    "text": "Votaría / 2 Nunca votaría / 99 NS/NC (No leer)"
+                },
+                {
+                    "code": "1",
+                    "text": "PAN / 2 PRI / 3 PRD / 4 PT / 5 PVEM / 6 MC / 7 Morena / 97 Otro / 98 Ninguno / 99 NS/NC (No leer)"
+                },
+                {
+                    "code": "4",
+                    "text": "A."
+                },
+                {
+                    "code": "5",
+                    "text": "Javier Bolaños"
+                },
+                {
+                    "code": "6",
+                    "text": "B."
+                },
+                {
+                    "code": "7",
+                    "text": "Víctor Wero Mercado"
+                },
+                {
+                    "code": "8",
+                    "text": "C."
+                },
+                {
+                    "code": "9",
+                    "text": "Luis Machuca"
+                },
+                {
+                    "code": "10",
+                    "text": "D."
+                },
+                {
+                    "code": "11",
+                    "text": "Sandra Anaya"
+                },
+                {
+                    "code": "12",
+                    "text": "E."
+                },
+                {
+                    "code": "13",
+                    "text": "Ale Flores"
+                },
+                {
+                    "code": "14",
+                    "text": "F."
+                },
+                {
+                    "code": "15",
+                    "text": "Meggie Salgado"
+                },
+                {
+                    "code": "16",
+                    "text": "G."
+                },
+                {
+                    "code": "17",
+                    "text": "Johann Moreno"
+                },
+                {
+                    "code": "18",
+                    "text": "H."
+                },
+                {
+                    "code": "19",
+                    "text": "Jesús Rosales"
+                },
+                {
+                    "code": "20",
+                    "text": "Agustín Alonso"
+                },
+                {
+                    "code": "21",
+                    "text": "J."
+                },
+                {
+                    "code": "22",
+                    "text": "Juan Ángel Flores"
+                },
+                {
+                    "code": "23",
+                    "text": "K."
+                },
+                {
+                    "code": "24",
+                    "text": "Elia Ortiz"
+                },
+                {
+                    "code": "25",
+                    "text": "L."
+                },
+                {
+                    "code": "26",
+                    "text": "Paula Trade"
+                }
+            ]
+        },
+        {
+            "code": "12",
+            "text": "Antes de que se lo mencionara, ¿usted había oído hablar o no de…? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Sí"
+                },
+                {
+                    "code": "2",
+                    "text": "No"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Espontaneo; no leer) (Pase a pregunta 14)"
+                },
+                {
+                    "code": "4",
+                    "text": "A."
+                },
+                {
+                    "code": "5",
+                    "text": "Jorge Argüelles"
+                },
+                {
+                    "code": "9",
+                    "text": "B."
+                },
+                {
+                    "code": "10",
+                    "text": "Lucy Meza"
+                },
+                {
+                    "code": "14",
+                    "text": "C."
+                },
+                {
+                    "code": "15",
+                    "text": "Jorge Meade"
+                },
+                {
+                    "code": "19",
+                    "text": "D."
+                },
+                {
+                    "code": "20",
+                    "text": "Manuel Martínez Garrigos"
+                },
+                {
+                    "code": "24",
+                    "text": "E."
+                },
+                {
+                    "code": "25",
+                    "text": "Daniel Terrazas"
+                },
+                {
+                    "code": "29",
+                    "text": "F."
+                },
+                {
+                    "code": "30",
+                    "text": "Andy Gordillo"
+                },
+                {
+                    "code": "34",
+                    "text": "G."
+                },
+                {
+                    "code": "35",
+                    "text": "Jessica Ortega"
+                }
+            ]
+        },
+        {
+            "code": "13",
+            "text": "¿Cuál es su opinión sobre …., buena o mala? (APP: aleatorizar nombres; ENCUESTADOR: Leer nombres)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Buena"
+                },
+                {
+                    "code": "2",
+                    "text": "Regular"
+                },
+                {
+                    "code": "3",
+                    "text": "Mala"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Espontaneo; no leer)"
+                },
+                {
+                    "code": "5",
+                    "text": "A."
+                },
+                {
+                    "code": "6",
+                    "text": "Jorge Argüelles"
+                },
+                {
+                    "code": "11",
+                    "text": "B."
+                },
+                {
+                    "code": "12",
+                    "text": "Lucy Meza"
+                },
+                {
+                    "code": "17",
+                    "text": "C."
+                },
+                {
+                    "code": "18",
+                    "text": "Jorge Meade"
+                },
+                {
+                    "code": "23",
+                    "text": "D."
+                },
+                {
+                    "code": "24",
+                    "text": "Manuel Martínez Garrigos"
+                },
+                {
+                    "code": "29",
+                    "text": "E."
+                },
+                {
+                    "code": "30",
+                    "text": "Daniel Terrazas"
+                },
+                {
+                    "code": "35",
+                    "text": "F."
+                },
+                {
+                    "code": "36",
+                    "text": "Andy Gordillo"
+                },
+                {
+                    "code": "41",
+                    "text": "G."
+                },
+                {
+                    "code": "42",
+                    "text": "Jessica Ortega"
+                }
+            ]
+        },
+        {
+            "code": "14",
+            "text": "Próximamente MORENA va a elegir la candidatura para Presidente(a) Municipal de Cuernavaca. De la siguiente lista, ¿usted a quién prefiere como candidato(a)? (ENCUESTADOR: Mostrar tarjeta con nombres)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Javier Bolaños"
+                },
+                {
+                    "code": "2",
+                    "text": "Víctor Wero Mercado"
+                },
+                {
+                    "code": "3",
+                    "text": "Luis Machuca"
+                },
+                {
+                    "code": "4",
+                    "text": "Sandra Anaya"
+                },
+                {
+                    "code": "5",
+                    "text": "Ale Flores"
+                },
+                {
+                    "code": "6",
+                    "text": "Meggie Salgado"
+                },
+                {
+                    "code": "7",
+                    "text": "Johann Moreno"
+                },
+                {
+                    "code": "8",
+                    "text": "Jesús Rosales"
+                },
+                {
+                    "code": "9",
+                    "text": "Agustín Alonso"
+                },
+                {
+                    "code": "10",
+                    "text": "Juan Ángel Flores"
+                },
+                {
+                    "code": "11",
+                    "text": "Elia Ortiz"
+                },
+                {
+                    "code": "12",
+                    "text": "Paula Trade"
+                },
+                {
+                    "code": "97",
+                    "text": "Otro (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "98",
+                    "text": "Ninguno(a) (Respuesta espontánea; no leer)"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Respuesta espontánea; no leer)"
+                }
+            ]
+        },
+        {
+            "code": "15",
+            "text": "Considerando a todos los miembros que trabajan en su hogar. Aproximadamente, ¿cuál es su ingreso mensual familiar? (ENCUESTADOR: leer opciones y esperar respuesta)",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Hasta $4,300"
+                },
+                {
+                    "code": "2",
+                    "text": "$4,300 a $13,000"
+                },
+                {
+                    "code": "3",
+                    "text": "$13,001 a $21,500"
+                },
+                {
+                    "code": "4",
+                    "text": "$21,501 a $30,000"
+                },
+                {
+                    "code": "5",
+                    "text": "$30,001 a $47,500"
+                },
+                {
+                    "code": "6",
+                    "text": "$47,501 a $90,500"
+                },
+                {
+                    "code": "7",
+                    "text": "Más de $90,500"
+                },
+                {
+                    "code": "99",
+                    "text": "NS/NR (Respuesta espontánea; no leer)"
+                }
+            ]
+        },
+        {
+            "code": "99",
+            "text": "NS/NR",
+            "options": [
+                {
+                    "code": "1",
+                    "text": "Correo electrónico"
+                },
+                {
+                    "code": "5",
+                    "text": "Facebook"
+                },
+                {
+                    "code": "9",
+                    "text": "WhatsApp"
+                },
+                {
+                    "code": "13",
+                    "text": "X/Twitter"
+                },
+                {
+                    "code": "17",
+                    "text": "Instagram"
+                },
+                {
+                    "code": "21",
+                    "text": "TikTok"
+                },
+                {
+                    "code": "25",
+                    "text": "Es todo, muchas gracias."
+                }
+            ]
+        }
+    ]
+}

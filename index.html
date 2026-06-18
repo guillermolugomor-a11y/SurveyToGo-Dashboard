@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurveyToGo - Dashboard Clima Político</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fa-solid fa-chart-line logo-icon"></i>
+                <span class="logo-text">S2T Analytics</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" id="btn-dashboard">
+                    <i class="fa-solid fa-house-chimney"></i> Resumen
+                </a>
+                <a href="#" class="nav-item" id="btn-candidates">
+                    <i class="fa-solid fa-user-group"></i> Candidaturas
+                </a>
+                <a href="#" class="nav-item" id="btn-table">
+                    <i class="fa-solid fa-list-check"></i> Entrevistas
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <p class="footer-version">Versión 1.0.0</p>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header bar -->
+            <header class="top-header">
+                <div class="header-title-area">
+                    <h1 class="main-title">Clima Político Cuernavaca</h1>
+                    <p class="main-subtitle">Estudio Sociodemográfico de Morelos 2026</p>
+                </div>
+                <div class="header-actions">
+                    <label class="btn-primary" for="csv-upload">
+                        <i class="fa-solid fa-file-csv"></i> Cargar CSV
+                    </label>
+                    <input type="file" id="csv-upload" accept=".csv" style="display: none;">
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-body">
+                <!-- Status Cards -->
+                <section class="metrics-grid">
+                    <div class="metric-card glass">
+                        <div class="metric-info">
+                            <span class="metric-label">Total Entrevistas</span>
+                            <h2 class="metric-value" id="val-total-interviews">0</h2>
+                        </div>
+                        <div class="metric-icon-box bg-indigo">
+                            <i class="fa-solid fa-clipboard-question"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card glass">
+                        <div class="metric-info">
+                            <span class="metric-label">Entrevistas Completas</span>
+                            <h2 class="metric-value" id="val-completed-interviews">0</h2>
+                        </div>
+                        <div class="metric-icon-box bg-teal">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                    </div>
+
+                    <div class="metric-card glass">
+                        <div class="metric-info">
+                            <span class="metric-label">Tasa de Finalización</span>
+                            <h2 class="metric-value" id="val-completion-rate">0%</h2>
+                        </div>
+                        <div class="metric-icon-box bg-purple">
+                            <i class="fa-solid fa-percent"></i>
+                        </div>
+                    </div>
+
+                    <div class="metric-card glass">
+                        <div class="metric-info">
+                            <span class="metric-label">Edad Promedio</span>
+                            <h2 class="metric-value" id="val-avg-age">0.0</h2>
+                        </div>
+                        <div class="metric-icon-box bg-amber">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Summary Charts -->
+                <section class="charts-section" id="section-charts-summary">
+                    <div class="charts-grid">
+                        <div class="chart-card glass span-1">
+                            <div class="chart-header">
+                                <h3>Intención de Voto (Partido)</h3>
+                            </div>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-voting-intention"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-card glass span-1">
+                            <div class="chart-header">
+                                <h3>Rechazo Electoral (Nunca Votaría)</h3>
+                            </div>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-voting-rejection"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-card glass span-2">
+                            <div class="chart-header">
+                                <h3>Medio de Información Preferido</h3>
+                            </div>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-media-consumption"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Candidates Charts -->
+                <section class="charts-section hidden" id="section-charts-candidates">
+                    <div class="charts-grid">
+                        <div class="chart-card glass span-2">
+                            <div class="chart-header">
+                                <h3>Nivel de Conocimiento (Aspirantes MORENA)</h3>
+                                <p class="chart-desc">% de encuestados que han oído hablar del personaje</p>
+                            </div>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-candidates-knowledge"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="chart-card glass span-2">
+                            <div class="chart-header">
+                                <h3>Nivel de Conocimiento (Aspirantes OPOSICIÓN)</h3>
+                                <p class="chart-desc">% de encuestados que han oído hablar del personaje</p>
+                            </div>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-opposition-knowledge"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Data Table -->
+                <section class="table-section" id="section-table">
+                    <div class="table-card glass">
+                        <div class="table-header">
+                            <h3>Registros de Entrevistas</h3>
+                            <div class="table-search">
+                                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                                <input type="text" id="search-input" placeholder="Buscar por Encuestador, ID...">
+                            </div>
+                        </div>
+                        <div class="table-wrapper">
+                            <table class="data-table" id="table-interviews">
+                                <thead>
+                                    <tr>
+                                        <th>ID Entrevista</th>
+                                        <th>Fecha</th>
+                                        <th>Encuestador</th>
+                                        <th>Duración</th>
+                                        <th>Edad</th>
+                                        <th>Género</th>
+                                        <th>Municipio</th>
+                                        <th>Estado</th>
+                                        <th>Detalles</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Dynamic rows loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal for Detailed Response View -->
+    <div class="modal-overlay hidden" id="modal-details">
+        <div class="modal-container glass">
+            <div class="modal-header">
+                <h2>Detalles de la Entrevista</h2>
+                <button class="btn-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body" id="modal-content">
+                <!-- Dynamically loaded interview questions and answers -->
+            </div>
+        </div>
+    </div>
+
+    <!-- CDNs -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <!-- Main Script -->
+    <script src="dashboard.js"></script>
+</body>
+</html>
